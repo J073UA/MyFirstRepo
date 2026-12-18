@@ -1,0 +1,16 @@
+''' El siguiente programa requiere un identificador
+unico para cada habitante , de su nombre se 
+extraen las primera dos letras
+y de su apellido primeras dos letras
+y de su año de nacimiento ultimos dos digitos
+'''
+
+print("Sistema de Generador unico  ")
+nombre = input('Cual es tu nombre? :  ')
+nombre2Caracteres = nombre[0:2].upper() #Obtemos indice 0 y 1 para las dos primeras letras y upper para Mayusculas
+apellido = input('Cual es tu aepllido? :  ')
+apellido2Caracteres = apellido[0:2].upper()
+anio = input('Cual es tu anio de nacimiento? (YYYY): ')
+anio2Caracteres = anio[2:4]
+
+print(f'Hola {nombre}, Bienvenido ')
